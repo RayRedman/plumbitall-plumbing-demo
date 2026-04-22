@@ -19,9 +19,9 @@ const CONFIG = {
     state: "FL",
     fullAddress: "1618 Sharkey St, Tallahassee, FL 32304",
     license: "",
-    logo: "assets/clients/active/logo.svg",
-    logoIcon: "assets/clients/active/logo.svg",
-    favicon: "favicon.svg",
+    logo: "/assets/clients/active/logo.svg",
+    logoIcon: "/assets/clients/active/logo.svg",
+    favicon: "/favicon.svg",
     yearEstablished: "2021",
     googleBusinessUrl: "https://g.co/kgs/plumbitall",
     tagline: "Your Local Family Plumbing Experts",
@@ -35,21 +35,19 @@ const CONFIG = {
   // ---------- Theme ----------
   theme: {
     primaryColor: "#0F2B46",
-    primaryColorDark: "#091D30",
-    primaryColorLight: "#1A3D5C",
+    primaryDark: "#091D30",
+    primaryLight: "#1A3D5C",
     accentColor: "#B87333",
-    accentColorDark: "#9A5F2A",
-    accentColorLight: "#D4945A",
-    backgroundColor: "#FFFFFF",
-    surfaceColor: "#F8F6F3",
-    textColor: "#1A1A1A",
-    textColorLight: "#555555",
-    headerBg: "#0F2B46",
-    headerText: "#FFFFFF",
-    footerBg: "#091D30",
-    footerText: "#CCCCCC",
-    buttonRadius: "8px",
-    cardRadius: "12px"
+    accentDark: "#9A5F2A",
+    accentLight: "#D4945A",
+    gold: "#B87333",
+    green: "#28A745",
+    gradientPrimary: "#0F2B46",
+    gradientAccent: "#B87333",
+    glassBg: "rgba(255, 255, 255, 1)",
+    shadowSoft: "0 4px 20px rgba(0, 0, 0, 0.08)",
+    shadowMedium: "0 8px 30px rgba(0, 0, 0, 0.12)",
+    shadowStrong: "0 15px 50px rgba(0, 0, 0, 0.15)",
   },
 
   // ---------- Navigation ----------
@@ -114,40 +112,46 @@ const CONFIG = {
 
   // ---------- Images ----------
   images: {
-    basePath: "assets/clients/active",
-    hero: "2022-12-27 (1).webp",
-    about: "2023-02-08.webp",
-    contact: "2023-02-08 (2).webp",
+    basePath: "/assets/clients/active/",
+    hero: "/assets/clients/active/2022-12-27 (1).webp",
+    about: "/assets/clients/active/2023-02-08.webp",
+    whyUs: "/assets/clients/active/2023-02-08 (4).webp",
+    contact: "/assets/clients/active/2023-02-08 (2).webp",
+    og: "/assets/clients/active/2022-12-27 (1).webp",
+    favicon: "/favicon.svg",
     services: {
-      "bathroom-remodeling": "2022-12-27 (1).webp",
-      "new-construction-plumbing": "2023-02-08.webp",
-      "shower-installation": "2023-02-08 (2).webp",
-      "water-heater-service": "2022-12-27 (3).webp",
-      "fixture-installation": "2023-02-08 (1).webp",
-      "toilet-installation-repair": "2023-05-19.webp",
-      "pipe-repair-repiping": "2022-12-27.webp",
-      "emergency-plumbing": "unnamed.webp"
+      "bathroom-remodeling": "/assets/clients/active/2022-12-27 (1).webp",
+      "new-construction-plumbing": "/assets/clients/active/2023-02-08.webp",
+      "shower-installation": "/assets/clients/active/2023-02-08 (2).webp",
+      "water-heater-service": "/assets/clients/active/2022-12-27 (3).webp",
+      "fixture-installation": "/assets/clients/active/2023-02-08 (1).webp",
+      "toilet-installation-repair": "/assets/clients/active/2023-05-19.webp",
+      "pipe-repair-repiping": "/assets/clients/active/2022-12-27.webp",
+      "emergency-plumbing": "/assets/clients/active/unnamed.webp"
     },
     gallery: {
+      enabled: true,
+      title: "Recent Work",
+      subtitle: "Real plumbing projects completed for Tallahassee homeowners",
       items: [
-        { src: "2022-12-27 (1).webp", alt: "Custom white bathroom with freestanding tub and black fixtures" },
-        { src: "2022-12-27 (2).webp", alt: "Freestanding bathtub installation" },
-        { src: "2023-02-08 (2).webp", alt: "Custom tile shower with mosaic accent and brushed gold fixtures" },
-        { src: "2023-02-08 (4).webp", alt: "Marble shower with chrome valve trim and built-in niches" },
-        { src: "2023-02-08 (1).webp", alt: "Brushed nickel kitchen faucet on marble countertop" },
-        { src: "2022-12-27 (3).webp", alt: "Tankless water heater exterior installation" },
-        { src: "2023-02-08.webp", alt: "New construction plumbing rough-in with PVC piping" },
-        { src: "2023-05-19.webp", alt: "Modern toilet installation with bidet attachment" },
-        { src: "2023-02-24.webp", alt: "Shower pan leveling and prep work" },
-        { src: "2023-12-06.webp", alt: "Bathroom waterproofing membrane installation" },
-        { src: "IMG_20210726_200824.webp", alt: "New construction foundation plumbing" },
-        { src: "2022-12-27.webp", alt: "Underground pipe installation and sewer line work" },
-        { src: "2023-02-08.jpg", alt: "Copper pipe rough-in behind wall" },
-        { src: "2023-02-08 (3).webp", alt: "Frameless glass shower enclosure" },
-        { src: "unnamed.webp", alt: "Toilet tank internal repair" }
+        { src: "/assets/clients/active/2022-12-27 (1).webp", alt: "Custom white bathroom with freestanding tub and black fixtures" },
+        { src: "/assets/clients/active/2022-12-27 (2).webp", alt: "Freestanding bathtub installation" },
+        { src: "/assets/clients/active/2023-02-08 (2).webp", alt: "Custom tile shower with mosaic accent and brushed gold fixtures" },
+        { src: "/assets/clients/active/2023-02-08 (4).webp", alt: "Marble shower with chrome valve trim and built-in niches" },
+        { src: "/assets/clients/active/2023-02-08 (1).webp", alt: "Brushed nickel kitchen faucet on marble countertop" },
+        { src: "/assets/clients/active/2022-12-27 (3).webp", alt: "Tankless water heater exterior installation" },
+        { src: "/assets/clients/active/2023-02-08.webp", alt: "New construction plumbing rough-in with PVC piping" },
+        { src: "/assets/clients/active/2023-05-19.webp", alt: "Modern toilet installation with bidet attachment" },
+        { src: "/assets/clients/active/2023-02-24.webp", alt: "Shower pan leveling and prep work" },
+        { src: "/assets/clients/active/2023-12-06.webp", alt: "Bathroom waterproofing membrane installation" },
+        { src: "/assets/clients/active/IMG_20210726_200824.webp", alt: "New construction foundation plumbing" },
+        { src: "/assets/clients/active/2022-12-27.webp", alt: "Underground pipe installation and sewer line work" },
+        { src: "/assets/clients/active/2023-02-08.jpg", alt: "Copper pipe rough-in behind wall" },
+        { src: "/assets/clients/active/2023-02-08 (3).webp", alt: "Frameless glass shower enclosure" },
+        { src: "/assets/clients/active/unnamed.webp", alt: "Toilet tank internal repair" }
       ]
     },
-    fallback: "2022-12-27 (1).webp"
+    fallback: "/assets/clients/active/2022-12-27 (1).webp"
   },
 
   // ---------- Hero ----------
@@ -164,9 +168,14 @@ const CONFIG = {
       "Family Owned & Operated"
     ],
     trustStrip: {
-      rating: "5.0",
-      reviewCount: "19",
-      text: "Trusted by Tallahassee homeowners"
+      enabled: true,
+      items: [
+        "Licensed & Insured",
+        "5.0 ★ Google Rating",
+        "19 Google Reviews",
+        "Family Owned & Operated",
+        "Serving Leon County",
+      ],
     },
     guaranteeBadge: {
       enabled: true,
@@ -202,98 +211,114 @@ const CONFIG = {
     items: [
       {
         id: "bathroom-remodeling",
-        name: "Bathroom Remodeling",
-        description: "Transform your bathroom with custom-designed renovations. From freestanding tubs to walk-in showers with premium tile and fixtures — we bring your vision to life.",
-        icon: "bath",
+        title: "Bathroom Remodeling",
+        shortDesc: "Custom-designed bathroom renovations — freestanding tubs, walk-in showers, and premium fixtures.",
+        fullDesc: "Transform your bathroom with custom-designed renovations. From freestanding tubs to walk-in showers with premium tile and fixtures — we bring your vision to life with expert craftsmanship and attention to detail.",
+        icon: "droplet",
+        image: "/assets/clients/active/2022-12-27 (1).webp",
         features: [
-          "Custom shower & tub installations",
-          "Vanity & countertop plumbing",
-          "Tile-ready shower pan work",
-          "Complete bathroom overhauls"
+          "Custom Shower & Tub Installations",
+          "Vanity & Countertop Plumbing",
+          "Tile-Ready Shower Pan Work",
+          "Complete Bathroom Overhauls"
         ]
       },
       {
         id: "new-construction-plumbing",
-        name: "New Construction Plumbing",
-        description: "Complete plumbing solutions for new builds. We handle rough-in, underground piping, fixture connections, and everything in between — built to code from the ground up.",
-        icon: "building",
+        title: "New Construction Plumbing",
+        shortDesc: "Complete plumbing for new builds — rough-in, underground, and trim-out, all to code.",
+        fullDesc: "Complete plumbing solutions for new builds. We handle rough-in, underground piping, fixture connections, and everything in between — built to code from the ground up.",
+        icon: "home",
+        image: "/assets/clients/active/2023-02-08.webp",
         features: [
-          "Rough-in plumbing",
-          "Underground pipe installation",
-          "Fixture hookups & trim-out",
-          "Code-compliant installations"
+          "Rough-In Plumbing",
+          "Underground Pipe Installation",
+          "Fixture Hookups & Trim-Out",
+          "Code-Compliant Installations"
         ]
       },
       {
         id: "shower-installation",
-        name: "Shower Installation",
-        description: "Custom shower installations featuring premium tile work, glass enclosures, and high-end fixtures. We handle everything from the shower pan to the final trim.",
+        title: "Shower Installation",
+        shortDesc: "Custom showers with premium tile, glass enclosures, and high-end fixtures.",
+        fullDesc: "Custom shower installations featuring premium tile work, glass enclosures, and high-end fixtures. We handle everything from the shower pan to the final trim.",
         icon: "droplet",
+        image: "/assets/clients/active/2023-02-08 (2).webp",
         features: [
-          "Walk-in shower builds",
-          "Glass enclosure installation",
-          "Tile & mosaic accent work",
-          "Shower valve & trim installation"
+          "Walk-In Shower Builds",
+          "Glass Enclosure Installation",
+          "Tile & Mosaic Accent Work",
+          "Shower Valve & Trim Installation"
         ]
       },
       {
         id: "water-heater-service",
-        name: "Water Heater Service",
-        description: "Professional water heater installation, repair, and replacement. We service both traditional tank and tankless water heaters for maximum efficiency and reliability.",
-        icon: "flame",
+        title: "Water Heater Service",
+        shortDesc: "Tank and tankless water heater installation, repair, and replacement.",
+        fullDesc: "Professional water heater installation, repair, and replacement. We service both traditional tank and tankless water heaters for maximum efficiency and reliability.",
+        icon: "fire",
+        image: "/assets/clients/active/2022-12-27 (3).webp",
         features: [
-          "Tankless water heater installation",
-          "Traditional tank replacement",
-          "Water heater repairs",
-          "Energy-efficient upgrades"
+          "Tankless Water Heater Installation",
+          "Traditional Tank Replacement",
+          "Water Heater Repairs",
+          "Energy-Efficient Upgrades"
         ]
       },
       {
         id: "fixture-installation",
-        name: "Fixture Installation",
-        description: "Expert installation of kitchen and bathroom fixtures including faucets, sinks, and garbage disposals. Upgrade your home with quality craftsmanship.",
+        title: "Fixture Installation",
+        shortDesc: "Kitchen and bathroom faucets, sinks, and fixture upgrades installed right.",
+        fullDesc: "Expert installation of kitchen and bathroom fixtures including faucets, sinks, and garbage disposals. Upgrade your home with quality craftsmanship.",
         icon: "wrench",
+        image: "/assets/clients/active/2023-02-08 (1).webp",
         features: [
-          "Kitchen faucet installation",
-          "Bathroom faucet & sink install",
-          "Garbage disposal installation",
-          "Outdoor faucet & hose bibs"
+          "Kitchen Faucet Installation",
+          "Bathroom Faucet & Sink Install",
+          "Garbage Disposal Installation",
+          "Outdoor Faucet & Hose Bibs"
         ]
       },
       {
         id: "toilet-installation-repair",
-        name: "Toilet Installation & Repair",
-        description: "From modern toilet installations to internal mechanism repairs — we handle all toilet services. Upgrade to a water-efficient model or fix your existing unit fast.",
+        title: "Toilet Installation & Repair",
+        shortDesc: "Modern toilet installs, repairs, and bidet attachments — fast and reliable.",
+        fullDesc: "From modern toilet installations to internal mechanism repairs — we handle all toilet services. Upgrade to a water-efficient model or fix your existing unit fast.",
         icon: "settings",
+        image: "/assets/clients/active/2023-05-19.webp",
         features: [
-          "New toilet installation",
-          "Toilet repair & rebuild",
-          "Bidet attachment installation",
-          "Running & leaking toilet fixes"
+          "New Toilet Installation",
+          "Toilet Repair & Rebuild",
+          "Bidet Attachment Installation",
+          "Running & Leaking Toilet Fixes"
         ]
       },
       {
         id: "pipe-repair-repiping",
-        name: "Pipe Repair & Repiping",
-        description: "Professional pipe repair, replacement, and whole-home repiping services. We fix leaks, replace corroded pipes, and upgrade your plumbing system for lasting performance.",
+        title: "Pipe Repair & Repiping",
+        shortDesc: "Leak repair, repiping, and sewer line service for lasting performance.",
+        fullDesc: "Professional pipe repair, replacement, and whole-home repiping services. We fix leaks, replace corroded pipes, and upgrade your plumbing system for lasting performance.",
         icon: "tool",
+        image: "/assets/clients/active/2022-12-27.webp",
         features: [
-          "Leak detection & repair",
-          "Copper & PEX repiping",
-          "Sewer line repair",
-          "Underground pipe work"
+          "Leak Detection & Repair",
+          "Copper & PEX Repiping",
+          "Sewer Line Repair",
+          "Underground Pipe Work"
         ]
       },
       {
         id: "emergency-plumbing",
-        name: "Emergency Plumbing",
-        description: "Plumbing emergencies don't wait — and neither do we. Available 24/7 for burst pipes, major leaks, sewer backups, and any urgent plumbing situation.",
-        icon: "alert",
+        title: "Emergency Plumbing",
+        shortDesc: "24/7 emergency plumbing — burst pipes, leaks, sewer backups, and more.",
+        fullDesc: "Plumbing emergencies don't wait — and neither do we. Available 24/7 for burst pipes, major leaks, sewer backups, and any urgent plumbing situation.",
+        icon: "zap",
+        image: "/assets/clients/active/unnamed.webp",
         features: [
-          "Available 24 hours a day",
-          "Burst pipe response",
-          "Sewer backup service",
-          "Emergency leak repair"
+          "Available 24 Hours a Day",
+          "Burst Pipe Response",
+          "Sewer Backup Service",
+          "Emergency Leak Repair"
         ]
       }
     ]
