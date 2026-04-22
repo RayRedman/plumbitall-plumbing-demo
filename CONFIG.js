@@ -17,10 +17,11 @@ const CONFIG = {
     tradeType: "Plumbing",
     city: "Tallahassee",
     state: "FL",
+    address: "1618 Sharkey St, Tallahassee, FL 32304",
     fullAddress: "1618 Sharkey St, Tallahassee, FL 32304",
     license: "",
-    logo: "/assets/clients/active/logo.svg",
-    logoIcon: "/assets/clients/active/logo.svg",
+    logo: "assets/clients/active/logo.svg",
+    logoIcon: "wrench",
     favicon: "/favicon.svg",
     yearEstablished: "2021",
     googleBusinessUrl: "https://g.co/kgs/plumbitall",
@@ -53,8 +54,8 @@ const CONFIG = {
   // ---------- Navigation ----------
   nav: [
     { label: "Home", href: "index.html" },
-    { label: "Services", href: "#", type: "servicesDropdown" },
-    { label: "Service Areas", href: "#", type: "areasDropdown" },
+    { label: "Services", type: "servicesDropdown" },
+    { label: "Service Areas", type: "serviceAreasDropdown" },
     { label: "About", href: "about.html" },
     { label: "Our Work", href: "our-work.html" },
     { label: "Contact", href: "contact.html" }
