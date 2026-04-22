@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+  <!-- Pipe wrench icon -->
+  <g transform="translate(8, 10)">
+    <circle cx="35" cy="40" r="34" fill="none" stroke="#0F2B46" stroke-width="2.5"/>
+    <!-- Pipe vertical -->
+    <rect x="30" y="18" width="10" height="40" rx="2" fill="#B87333"/>
+    <!-- Wrench jaw top -->
+    <path d="M26 22 L30 18 L40 18 L44 22 L44 28 L26 28 Z" fill="#0F2B46"/>
+    <!-- Wrench jaw bottom -->
+    <path d="M28 48 L30 52 L40 52 L42 48" fill="#0F2B46" stroke="#0F2B46" stroke-width="1.5"/>
+    <!-- Water drop -->
+    <path d="M35 60 C33 63, 33 65, 35 66 C37 65, 37 63, 35 60 Z" fill="#4A9BD9"/>
+  </g>
+
+  <!-- Company Name -->
+  <text x="88" y="30" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="22" fill="#0F2B46" letter-spacing="1">PLUMB-IT-ALL</text>
+  <text x="88" y="52" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="13" fill="#B87333" letter-spacing="2">LLC</text>
+  <text x="88" y="75" font-family="Arial, Helvetica, sans-serif" font-weight="400" font-size="9" fill="#0F2B46" letter-spacing="3">RENOVATIONS &#x2022; NEW CONSTRUCTION &#x2022; 24/7</text>
+</svg>
